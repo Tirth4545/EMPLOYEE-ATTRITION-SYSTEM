@@ -1,0 +1,4 @@
+Case,Row_Index,Actual,Predicted_Prob,Predicted_Label,Top_Drivers
+High-Risk True Positive (Employee Left),911,Yes,0.9932,Yes,LogMonthlyIncome=-2.342 (SHAP=+0.263); NoStock_x_LowIncome=4.95 (SHAP=+0.163); Single_x_OverTime=3.2449 (SHAP=+0.095); OverTime_x_Distance=3.3937 (SHAP=+0.086); JobInvolvement=-2.4699 (SHAP=+0.072); DailyRate=-0.511 (SHAP=+0.052)
+Low-Risk True Negative (Employee Stayed),1288,No,0.0014,No,TravelOrdinal=-2.0236 (SHAP=-0.018); SatisfactionMean=0.523 (SHAP=-0.015); NoStock_x_LowIncome=-0.6561 (SHAP=-0.012); RoleTenureRatio=1.4358 (SHAP=-0.011); ManagerStabilityRatio=1.4592 (SHAP=-0.011); TrainingTimesLastYear=2.58 (SHAP=-0.011)
+Borderline False Positive (Employee Stayed),684,No,0.3602,Yes,LogMonthlyIncome=0.9353 (SHAP=-0.155); SatisfactionMean=-1.9275 (SHAP=+0.072); EnvironmentSatisfaction=-1.5776 (SHAP=+0.059); ManagerStabilityRatio=-1.7172 (SHAP=+0.056); MonthlyIncome=0.6795 (SHAP=+0.045); YearsAtCompany=-0.9944 (SHAP=+0.044)

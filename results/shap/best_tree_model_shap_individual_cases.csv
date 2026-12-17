@@ -1,0 +1,4 @@
+Case,Row_Index,Actual,Predicted_Prob,Predicted_Label,Top_Drivers
+High-Risk True Positive (Employee Left),688,Yes,0.9722,Yes,AvgTenurePerCompany=0.5 (SHAP=+0.350); NoStock_x_LowIncome=0.4715 (SHAP=+0.345); OverTime_x_LowWLB=1.0 (SHAP=+0.275); JobRole_Laboratory Technician=0.0 (SHAP=-0.269); Travel_x_OverTime=1.0 (SHAP=+0.265); YearsWithCurrManager=0.0 (SHAP=+0.241)
+Low-Risk True Negative (Employee Stayed),1288,No,0.0139,No,NoStock_x_LowIncome=0.0 (SHAP=-0.397); JobSatisfaction=4.0 (SHAP=-0.372); Department_Research & Development=1.0 (SHAP=-0.320); TravelOrdinal=0.0 (SHAP=-0.249); JobRole_Laboratory Technician=0.0 (SHAP=-0.225); DistanceFromHome=2.0 (SHAP=-0.202)
+Borderline Employee Case,1241,No,0.3519,No,NoStock_x_LowIncome=0.0 (SHAP=-0.521); JobInvolvement=1.0 (SHAP=+0.318); EngagementScore=2.75 (SHAP=+0.241); Department_Research & Development=0.0 (SHAP=+0.235); JobRole_Laboratory Technician=0.0 (SHAP=-0.223); Travel_x_OverTime=0.0 (SHAP=-0.195)

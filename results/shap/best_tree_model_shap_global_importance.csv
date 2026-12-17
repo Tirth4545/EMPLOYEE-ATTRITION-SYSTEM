@@ -1,0 +1,51 @@
+Feature,Mean_Abs_SHAP,Mean_Signed_SHAP,Feature_SHAP_Corr,Predictive_Association
+NoStock_x_LowIncome,0.4508141137331223,-0.12025750493346445,0.7881914412924415,Higher values associated with higher predicted attrition risk
+Department_Research & Development,0.28579749879685407,-0.141320270058828,-0.9962059437023575,Higher values associated with lower predicted attrition risk
+JobRole_Laboratory Technician,0.2743800063484407,-0.13410058741050035,0.9966887582506451,Higher values associated with higher predicted attrition risk
+AvgTenurePerCompany,0.236282924460662,-0.058379257901820816,-0.7113199760327354,Higher values associated with lower predicted attrition risk
+Travel_x_OverTime,0.22601213929725936,-0.10340975925893776,0.9326457135939528,Higher values associated with higher predicted attrition risk
+OverTime_x_LowWLB,0.22435606008922335,-0.09253036311003472,0.947449671549125,Higher values associated with higher predicted attrition risk
+BusinessTravel_Travel_Frequently,0.21527949746392902,-0.09929524505185466,0.9952767256314662,Higher values associated with higher predicted attrition risk
+JobSatisfaction,0.21261044802630288,-0.07689779273208446,-0.768833010171655,Higher values associated with lower predicted attrition risk
+LowSatisfactionCount,0.18229379232984702,-0.04851533988558367,0.9014166033290336,Higher values associated with higher predicted attrition risk
+Age,0.17001903582699912,-0.044230723195571635,-0.8573476428928751,Higher values associated with lower predicted attrition risk
+OverTime_Yes,0.16055295765380273,-0.1255752340583512,0.977052427752094,Higher values associated with higher predicted attrition risk
+SatisfactionStd,0.15406616992148595,-0.03435719768911067,0.8942407236024333,Higher values associated with higher predicted attrition risk
+DistanceFromHome,0.14344691384107633,-0.041446119376160384,0.8701169533160205,Higher values associated with higher predicted attrition risk
+MaritalStatus_Single,0.1388033506876504,-0.05522687312603283,0.9866043057958124,Higher values associated with higher predicted attrition risk
+YearsWithCurrManager,0.13580437222488861,-0.02350133070437674,-0.6567823284236141,Higher values associated with lower predicted attrition risk
+TravelOrdinal,0.13030465563309557,-0.07117811530353015,0.9596246577689111,Higher values associated with higher predicted attrition risk
+JobLevel,0.1260579238095653,-0.02675607839028768,-0.7374087117323392,Higher values associated with lower predicted attrition risk
+OverTime_x_Distance,0.12491897162858041,-0.05438096835283729,0.7727315603609979,Higher values associated with higher predicted attrition risk
+EngagementScore,0.11938828930117383,-0.021668770512100914,-0.8792768450723534,Higher values associated with lower predicted attrition risk
+StockOptionLevel,0.1097985164442318,-0.1097985164442318,0.75684435696529,Higher values associated with higher predicted attrition risk
+JobInvolvement,0.10863347096546004,-0.06210894895030697,-0.9322791430160028,Higher values associated with lower predicted attrition risk
+Gender_Male,0.10717223397719126,-0.07722733965388505,0.9824155377767728,Higher values associated with higher predicted attrition risk
+EnvironmentSatisfaction,0.09612032086953401,-0.032796340395778105,-0.9536619732517618,Higher values associated with lower predicted attrition risk
+Department_Sales,0.09602397643992952,-0.027684154918517678,0.9916598950225931,Higher values associated with higher predicted attrition risk
+EducationField_Medical,0.0752910177177341,-0.07518075788076493,-0.9741863151462757,Higher values associated with lower predicted attrition risk
+SatisfactionMean,0.07326824651516835,-0.024121383981716458,-0.8989722616464793,Higher values associated with lower predicted attrition risk
+MaritalStatus_Married,0.06882390882966903,-0.06876548689180989,-0.8635905195175128,Higher values associated with lower predicted attrition risk
+DailyRate,0.06711081145303675,-0.011034671814869277,-0.8583967225242047,Higher values associated with lower predicted attrition risk
+ManagerStabilityRatio,0.06263874305442639,-0.009591659346644453,-0.9177888357335157,Higher values associated with lower predicted attrition risk
+JobRole_Research Scientist,0.062441173008674807,-0.03068244639730258,-0.9882975138957002,Higher values associated with lower predicted attrition risk
+MonthlyIncome,0.06182620259246655,-0.015373414672910432,-0.6614988455985236,Higher values associated with lower predicted attrition risk
+LogMonthlyIncome,0.061476007796362246,-0.015516892986693183,-0.7423635015502785,Higher values associated with lower predicted attrition risk
+YearsWithoutPromotionInRole,0.06083924177823692,-0.014534541264329952,-0.8591185108384597,Higher values associated with lower predicted attrition risk
+Education,0.05580820754079303,-0.01599267150912172,-0.5996896984716352,Higher values associated with lower predicted attrition risk
+RelationshipSatisfaction,0.05467998897160448,-0.013687756903735653,-0.72983354556248,Higher values associated with lower predicted attrition risk
+NumCompaniesWorked,0.0509270378661113,-0.01521690003365624,0.5586661531788818,Higher values associated with higher predicted attrition risk
+TenureRatio,0.04717142419147032,-0.01226929411944753,-0.7611467471063507,Higher values associated with lower predicted attrition risk
+WorkLifeBalance,0.03979241910515114,-0.0089872753668191,-0.8543940022018667,Higher values associated with lower predicted attrition risk
+Single_x_OverTime,0.035761704592120934,-0.012519822656543302,0.9829260743323329,Higher values associated with higher predicted attrition risk
+TotalWorkingYears,0.03476267139023907,-0.011724153694842664,-0.6463184740880561,Higher values associated with lower predicted attrition risk
+JobRole_Sales Executive,0.03134627878432719,-0.005093043142575191,0.9445236273749952,Higher values associated with higher predicted attrition risk
+RoleTenureRatio,0.026978124780214063,-0.00479286370954406,-0.8963788576061782,Higher values associated with lower predicted attrition risk
+BusinessTravel_Travel_Rarely,0.026674266297558997,-0.020401770951882996,0.9208522105465188,Higher values associated with higher predicted attrition risk
+YearsAtCompany,0.024437021269511753,-0.0053783105275797246,-0.39350649101302604,Higher values associated with lower predicted attrition risk
+YearsInCurrentRole,0.012932847035412484,-0.005618896139660959,-0.5120423043428868,Higher values associated with lower predicted attrition risk
+JobRole_Sales Representative,0.009706646152551329,-0.0004449638982296972,0.9755010925928744,Higher values associated with higher predicted attrition risk
+AgeMinusWorkingYears,0.009552723255360353,-0.0019961027235086233,-0.7627865800126765,Higher values associated with lower predicted attrition risk
+MonthlyRate,0.00652828887219041,-0.0011028333801385414,0.32010038288330894,Higher values associated with higher predicted attrition risk
+IncomePerYearExp,0.003950519591450832,-0.0008228534315248587,0.626118504217677,Higher values associated with higher predicted attrition risk
+HourlyRate,0.003716267427002855,-0.0002751758290801278,-0.4780174203793287,Higher values associated with lower predicted attrition risk

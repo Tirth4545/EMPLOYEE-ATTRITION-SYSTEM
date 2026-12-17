@@ -1,0 +1,263 @@
+========================================================================
+MODEL: Logistic Regression
+--- Default Threshold (0.50) ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.8977    0.9595    0.9276       247
+  Left (Yes)     0.6667    0.4255    0.5195        47
+
+    accuracy                         0.8741       294
+   macro avg     0.7822    0.6925    0.7235       294
+weighted avg     0.8608    0.8741    0.8624       294
+
+--- CV-OOF Calibrated Threshold ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.9073    0.9109    0.9091       247
+  Left (Yes)     0.5217    0.5106    0.5161        47
+
+    accuracy                         0.8469       294
+   macro avg     0.7145    0.7108    0.7126       294
+weighted avg     0.8456    0.8469    0.8463       294
+
+========================================================================
+MODEL: SVM
+--- Default Threshold (0.50) ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.8832    0.9798    0.9290       247
+  Left (Yes)     0.7500    0.3191    0.4478        47
+
+    accuracy                         0.8741       294
+   macro avg     0.8166    0.6495    0.6884       294
+weighted avg     0.8619    0.8741    0.8521       294
+
+--- CV-OOF Calibrated Threshold ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.8953    0.9352    0.9149       247
+  Left (Yes)     0.5556    0.4255    0.4819        47
+
+    accuracy                         0.8537       294
+   macro avg     0.7255    0.6804    0.6984       294
+weighted avg     0.8410    0.8537    0.8456       294
+
+========================================================================
+MODEL: KNN
+--- Default Threshold (0.50) ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.8940    0.7854    0.8362       247
+  Left (Yes)     0.3117    0.5106    0.3871        47
+
+    accuracy                         0.7415       294
+   macro avg     0.6028    0.6480    0.6117       294
+weighted avg     0.8009    0.7415    0.7644       294
+
+--- CV-OOF Calibrated Threshold ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.8963    0.8745    0.8852       247
+  Left (Yes)     0.4151    0.4681    0.4400        47
+
+    accuracy                         0.8095       294
+   macro avg     0.6557    0.6713    0.6626       294
+weighted avg     0.8193    0.8095    0.8141       294
+
+========================================================================
+MODEL: Decision Tree
+--- Default Threshold (0.50) ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.9042    0.8785    0.8912       247
+  Left (Yes)     0.4444    0.5106    0.4752        47
+
+    accuracy                         0.8197       294
+   macro avg     0.6743    0.6946    0.6832       294
+weighted avg     0.8307    0.8197    0.8247       294
+
+--- CV-OOF Calibrated Threshold ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.9025    0.8623    0.8820       247
+  Left (Yes)     0.4138    0.5106    0.4571        47
+
+    accuracy                         0.8061       294
+   macro avg     0.6582    0.6865    0.6696       294
+weighted avg     0.8244    0.8061    0.8141       294
+
+========================================================================
+MODEL: Random Forest
+--- Default Threshold (0.50) ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.8864    0.9474    0.9159       247
+  Left (Yes)     0.5667    0.3617    0.4416        47
+
+    accuracy                         0.8537       294
+   macro avg     0.7265    0.6545    0.6787       294
+weighted avg     0.8353    0.8537    0.8400       294
+
+--- CV-OOF Calibrated Threshold ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.9106    0.9069    0.9087       247
+  Left (Yes)     0.5208    0.5319    0.5263        47
+
+    accuracy                         0.8469       294
+   macro avg     0.7157    0.7194    0.7175       294
+weighted avg     0.8483    0.8469    0.8476       294
+
+========================================================================
+MODEL: Extra Trees
+--- Default Threshold (0.50) ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.8945    0.9271    0.9105       247
+  Left (Yes)     0.5263    0.4255    0.4706        47
+
+    accuracy                         0.8469       294
+   macro avg     0.7104    0.6763    0.6906       294
+weighted avg     0.8357    0.8469    0.8402       294
+
+--- CV-OOF Calibrated Threshold ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.9102    0.9028    0.9065       247
+  Left (Yes)     0.5102    0.5319    0.5208        47
+
+    accuracy                         0.8435       294
+   macro avg     0.7102    0.7174    0.7137       294
+weighted avg     0.8463    0.8435    0.8448       294
+
+========================================================================
+MODEL: Gradient Boosting
+--- Default Threshold (0.50) ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.8989    0.9717    0.9339       247
+  Left (Yes)     0.7407    0.4255    0.5405        47
+
+    accuracy                         0.8844       294
+   macro avg     0.8198    0.6986    0.7372       294
+weighted avg     0.8736    0.8844    0.8710       294
+
+--- CV-OOF Calibrated Threshold ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.9098    0.9393    0.9243       247
+  Left (Yes)     0.6154    0.5106    0.5581        47
+
+    accuracy                         0.8707       294
+   macro avg     0.7626    0.7250    0.7412       294
+weighted avg     0.8627    0.8707    0.8658       294
+
+========================================================================
+MODEL: XGBoost
+--- Default Threshold (0.50) ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.8769    0.9514    0.9126       247
+  Left (Yes)     0.5385    0.2979    0.3836        47
+
+    accuracy                         0.8469       294
+   macro avg     0.7077    0.6246    0.6481       294
+weighted avg     0.8228    0.8469    0.8280       294
+
+--- CV-OOF Calibrated Threshold ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.8983    0.8583    0.8778       247
+  Left (Yes)     0.3966    0.4894    0.4381        47
+
+    accuracy                         0.7993       294
+   macro avg     0.6474    0.6738    0.6580       294
+weighted avg     0.8181    0.7993    0.8075       294
+
+========================================================================
+MODEL: LightGBM
+--- Default Threshold (0.50) ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.8889    0.9717    0.9284       247
+  Left (Yes)     0.7083    0.3617    0.4789        47
+
+    accuracy                         0.8741       294
+   macro avg     0.7986    0.6667    0.7037       294
+weighted avg     0.8600    0.8741    0.8566       294
+
+--- CV-OOF Calibrated Threshold ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.9191    0.8745    0.8963       247
+  Left (Yes)     0.4746    0.5957    0.5283        47
+
+    accuracy                         0.8299       294
+   macro avg     0.6969    0.7351    0.7123       294
+weighted avg     0.8481    0.8299    0.8374       294
+
+========================================================================
+MODEL: CatBoost
+--- Default Threshold (0.50) ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.8918    0.9676    0.9282       247
+  Left (Yes)     0.6923    0.3830    0.4932        47
+
+    accuracy                         0.8741       294
+   macro avg     0.7920    0.6753    0.7107       294
+weighted avg     0.8599    0.8741    0.8586       294
+
+--- CV-OOF Calibrated Threshold ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.9160    0.8826    0.8990       247
+  Left (Yes)     0.4821    0.5745    0.5243        47
+
+    accuracy                         0.8333       294
+   macro avg     0.6991    0.7285    0.7116       294
+weighted avg     0.8466    0.8333    0.8391       294
+
+========================================================================
+MODEL: Voting Ensemble
+--- Default Threshold (0.50) ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.8922    0.9717    0.9302       247
+  Left (Yes)     0.7200    0.3830    0.5000        47
+
+    accuracy                         0.8776       294
+   macro avg     0.8061    0.6773    0.7151       294
+weighted avg     0.8647    0.8776    0.8615       294
+
+--- CV-OOF Calibrated Threshold ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.8958    0.9393    0.9170       247
+  Left (Yes)     0.5714    0.4255    0.4878        47
+
+    accuracy                         0.8571       294
+   macro avg     0.7336    0.6824    0.7024       294
+weighted avg     0.8439    0.8571    0.8484       294
+
+========================================================================
+MODEL: Stacking Ensemble
+--- Default Threshold (0.50) ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.8918    0.9676    0.9282       247
+  Left (Yes)     0.6923    0.3830    0.4932        47
+
+    accuracy                         0.8741       294
+   macro avg     0.7920    0.6753    0.7107       294
+weighted avg     0.8599    0.8741    0.8586       294
+
+--- CV-OOF Calibrated Threshold ---
+              precision    recall  f1-score   support
+
+ Stayed (No)     0.8958    0.9393    0.9170       247
+  Left (Yes)     0.5714    0.4255    0.4878        47
+
+    accuracy                         0.8571       294
+   macro avg     0.7336    0.6824    0.7024       294
+weighted avg     0.8439    0.8571    0.8484       294

@@ -1,0 +1,13 @@
+Source_Type,Study,Venue,Best_Model,Imbalance_Handling,Reported_Accuracy_Pct,Reported_Precision,Reported_Recall,Reported_F1,Reported_ROCAUC,Protocol_Notes
+Published / Reference,Alduayj & Rajpoot (2018),IEEE IIT Conf.,KNN (k=3) + ADASYN / RF + FS,ADASYN (resampled eval),,,,0.93,,F1=0.930 on ADASYN-balanced dataset; F1=0.909 for RF with 12/29 selected features.
+Published / Reference,Fallucchi et al. (2020),Computers (MDPI),Gaussian Naive Bayes,None (raw imbalanced),,,0.541,,,"Focused on minority recall (0.541) and low FNR (4.5%) on raw 1,470-row dataset."
+Published / Reference,"Pratt, Boudhane & Cakula (2021)",Baltic J. Modern Computing,Random Forest,None (raw imbalanced),85.12,,,,,Peaked at 85.12% accuracy; primarily reported overall accuracy.
+Published / Reference,Qutub et al. (2021) - LR,IJMLC,Logistic Regression,None (raw imbalanced),88.43,0.74,0.46,0.57,0.8593,Leak-free imbalanced split; LR led accuracy & AUC (0.8593) but low minority recall (0.46).
+Published / Reference,Qutub et al. (2021) - RF,IJMLC,Random Forest,None (raw imbalanced),85.03,0.6,0.28,0.39,0.7502,Same leak-free benchmark; RF suffered severe minority recall drop (0.28).
+Published / Reference,Al-Darraji et al. (2021),Computers (MDPI),Deep Neural Network,Synthetic Balanced Dataset,94.52,0.9458,0.9452,0.9452,,~91% accuracy on original dataset; 94.52% evaluated on balanced/synthetic dataset.
+Published / Reference,Raza et al. (2022),Applied Sciences (MDPI),Extra Trees Classifier,SMOTE (dataset-level),93.0,,,,,EEDA + SMOTE applied prior to evaluation; inflated accuracy due to balanced/synthetic evaluation.
+Published / Reference,Reference Repo (GitHub ZIP),Unpublished Baseline,Logistic Regression,None (full-data binarization),87.76,0.64,0.42,0.51,,Reference Attrition.ipynb test set (30% unstratified): high leakage & poor recall (0.42).
+Our Experiment,Ours (Proposed) - Best @ th=0.50,M.Tech Experimental (Leak-Free),Voting Ensemble,In-Fold Tuned + Domain FE,87.76,0.72,0.383,0.5,0.819,"Stratified 80/20 test (n=294), AP=0.5832, MCC=0.4659, BalAcc=0.6773"
+Our Experiment,Ours (Proposed) - Best @ OOF-Opt Th,M.Tech Experimental (Leak-Free),Voting Ensemble,In-Fold Tuned + OOF Th=0.40,85.71,0.5714,0.4255,0.4878,0.819,"Stratified 80/20 test (n=294), AP=0.5832, MCC=0.4128, BalAcc=0.6824"
+Our Experiment,Ours (Proposed) - Tuned LR,M.Tech Experimental (Leak-Free),Logistic Regression,In-Fold Tuned + OOF Th=0.30,84.69,0.5217,0.5106,0.5161,0.8227,"Direct comparison vs Qutub LR & Ref Repo LR; AP=0.5697, MCC=0.4253"
+Our Experiment,Ours (Proposed) - Tuned RF,M.Tech Experimental (Leak-Free),Random Forest,In-Fold Tuned + OOF Th=0.41,84.69,0.5208,0.5319,0.5263,0.8183,"Direct comparison vs Pratt RF & Qutub RF; AP=0.5615, MCC=0.4351"

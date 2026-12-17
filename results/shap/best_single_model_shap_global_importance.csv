@@ -1,0 +1,71 @@
+Feature,Mean_Abs_SHAP,Mean_Signed_SHAP,Feature_SHAP_Corr,Predictive_Association
+LogMonthlyIncome,0.0627970105452251,0.0031252870952240045,-0.8878209415645362,Higher values associated with lower predicted attrition risk
+MonthlyIncome,0.022035076125275305,0.005260018513463619,0.8405539057770719,Higher values associated with higher predicted attrition risk
+YearsAtCompany,0.019026679174068997,-0.004082865514518564,-0.8020214674622184,Higher values associated with lower predicted attrition risk
+NumCompaniesWorked,0.014823202588310469,0.005741867036147554,0.7554987234421767,Higher values associated with higher predicted attrition risk
+TravelOrdinal,0.012352320227969912,0.0039663292989026945,0.8059548753288709,Higher values associated with higher predicted attrition risk
+JobLevel,0.012081207755260814,0.002808170587660679,0.7365491475462914,Higher values associated with higher predicted attrition risk
+SatisfactionMean,0.011995431027530392,0.0017190161911976004,-0.6736968737912861,Higher values associated with lower predicted attrition risk
+JobInvolvement,0.01167418910591087,0.00374937754907737,-0.6958250706027955,Higher values associated with lower predicted attrition risk
+OverTime_Yes,0.010013423597333615,0.004811692941581135,0.6543339339863666,Higher values associated with higher predicted attrition risk
+NoStock_x_LowIncome,0.009533973433834681,0.004183272621973474,0.7250965682214192,Higher values associated with higher predicted attrition risk
+EnvironmentSatisfaction,0.008579970780826522,-0.00039684094780871094,-0.6099638954506363,Higher values associated with lower predicted attrition risk
+RoleTenureRatio,0.008220682867977771,0.0016885024454396716,-0.5948107218312135,Higher values associated with lower predicted attrition risk
+YearsSinceLastPromotion,0.00814582721527093,0.0031601693471734627,0.7556640418043339,Higher values associated with higher predicted attrition risk
+YearsWithCurrManager,0.007228060365264027,0.001644234856089141,0.6252872490831854,Higher values associated with higher predicted attrition risk
+ManagerStabilityRatio,0.007212302260527433,0.001852649532467749,-0.5843683811584527,Higher values associated with lower predicted attrition risk
+IncomePerYearExp,0.005806323505501569,0.0008841572037875167,0.5745430098864961,Higher values associated with higher predicted attrition risk
+OverTime_x_Distance,0.005771314555350769,0.001474709925953013,0.7969848766375994,Higher values associated with higher predicted attrition risk
+DistanceFromHome,0.005371351174857065,-5.018541407217621e-05,0.5289815685133099,Higher values associated with higher predicted attrition risk
+JobRole_Research Scientist,0.00525878605377902,-0.004402465365693625,-0.5690942473501703,Higher values associated with lower predicted attrition risk
+JobRole_Laboratory Technician,0.005112269526928724,0.004613805452737039,0.6387299697644407,Higher values associated with higher predicted attrition risk
+Single_x_OverTime,0.0049921196186447254,0.003675480669303193,0.7631772102837054,Higher values associated with higher predicted attrition risk
+OverTime_x_LowWLB,0.00481238558803093,0.001860586059542953,0.4987763843277652,Higher values associated with higher predicted attrition risk
+TrainingTimesLastYear,0.004585429329449065,-0.0018963220932681323,-0.5554191444954696,Higher values associated with lower predicted attrition risk
+Age,0.004211463037426588,0.00018195402927580776,-0.47396056500014705,Higher values associated with lower predicted attrition risk
+WorkLifeBalance,0.003962873249502007,-0.00038171888364753456,-0.5534493555609429,Higher values associated with lower predicted attrition risk
+IncomePerJobLevel,0.0039575174804412395,-0.0006461326814491661,0.4405141944390058,Higher values associated with higher predicted attrition risk
+SatisfactionStd,0.0034344568928506565,-0.0009443662947169232,0.4605721035309375,Higher values associated with higher predicted attrition risk
+EducationField_Medical,0.0034193700598388293,-0.0031026150763156235,-0.4066541185381552,Higher values associated with lower predicted attrition risk
+LowSatisfactionCount,0.003413813412625807,-0.0018229855296020769,-0.43287833452830493,Higher values associated with lower predicted attrition risk
+JobRole_Sales Representative,0.003400798638277406,0.003400798638277406,0.7872885358428396,Higher values associated with higher predicted attrition risk
+JobRole_Sales Executive,0.003376206634051891,0.002189273460025867,0.5553051483098025,Higher values associated with higher predicted attrition risk
+JobRole_Research Director,0.0032319614642944,-0.0032319614642944,-0.8791559130122004,Higher values associated with lower predicted attrition risk
+EngagementScore,0.0029511594025994153,0.0010695366689726085,-0.461266324718758,Higher values associated with lower predicted attrition risk
+YearsInCurrentRole,0.002894731606073001,-0.00031911426937680884,0.3569371611883063,Higher values associated with higher predicted attrition risk
+TotalWorkingYears,0.002827326002700293,-0.0002876427833014731,-0.4590618241094516,Higher values associated with lower predicted attrition risk
+AvgTenurePerCompany,0.0027047981002158335,-0.00022300310315754668,-0.5034225058772823,Higher values associated with lower predicted attrition risk
+EducationField_Life Sciences,0.0026912813878946376,-0.0012321144712993377,-0.2772907595911587,Higher values associated with lower predicted attrition risk
+Department_Sales,0.002239946891818444,0.0006841065936152227,0.2541809801186758,Higher values associated with higher predicted attrition risk
+TenureRatio,0.0021847687506240097,-1.3715066050158827e-05,0.24497031936965655,Higher values associated with higher predicted attrition risk
+YearsWithoutPromotionInRole,0.0018254848178353982,-0.000152780823758698,-0.3463634836584193,Higher values associated with lower predicted attrition risk
+Gender_Male,0.0017829423178422296,-0.0006981560173001671,0.19197164734050987,Higher values associated with higher predicted attrition risk
+Travel_x_OverTime,0.0015970616213044967,-0.0011634088512539101,-0.3804100131367374,Higher values associated with lower predicted attrition risk
+RateToMonthlyRatio,0.001415235953470886,0.00044297816014593965,0.3818665074113421,Higher values associated with higher predicted attrition risk
+MaritalStatus_Married,0.00136109422081697,-0.0005034071430208371,-0.16222513790526513,Higher values associated with lower predicted attrition risk
+JobSatisfaction,0.0013212427231569191,-0.0007159165829060951,-0.2513059665888567,Higher values associated with lower predicted attrition risk
+RelationshipSatisfaction,0.0012876661381174457,0.00012624884839823123,-0.21120868789294908,Higher values associated with lower predicted attrition risk
+EducationField_Technical Degree,0.0011742102808182454,0.0011742102808182454,0.6265186700577897,Higher values associated with higher predicted attrition risk
+DailyRate,0.001130452970969759,-8.411908554208078e-05,-0.1999785903187027,Higher values associated with lower predicted attrition risk
+MonthlyRate,0.0010678127185374284,-0.0007713439543079957,0.06639117025682065,Higher values associated with higher predicted attrition risk
+MaritalStatus_Single,0.0009328238785136292,-8.084073085732268e-05,0.1224633600853977,Higher values associated with higher predicted attrition risk
+JobRole_Manager,0.0009209364621641784,0.00044478220936286267,-0.035977388641686155,Non-linear or context-dependent association
+PercentSalaryHike,0.0008759468339634768,-0.0003197037118294443,-0.20323029081089852,Higher values associated with lower predicted attrition risk
+Department_Research & Development,0.0008427387185554884,-0.0002720387564346991,-0.11957393057494739,Higher values associated with lower predicted attrition risk
+JobRole_Human Resources,0.0008364405817541691,0.0008364405817541691,0.6938089935662565,Higher values associated with higher predicted attrition risk
+MaritalStatus_Divorced,0.0008146206891678604,-7.967896161285176e-05,0.03775829927616539,Non-linear or context-dependent association
+Education,0.0007866810853370071,-0.00030568258166800325,-0.07605748477738654,Higher values associated with lower predicted attrition risk
+HourlyRate,0.0006574562412880009,0.00012360697211254005,0.10414084078935976,Higher values associated with higher predicted attrition risk
+EducationField_Other,0.0006169940530095201,-0.0006169940530095201,-0.45735160240881906,Higher values associated with lower predicted attrition risk
+StockOptionLevel,0.0005647686604137924,-0.00032795590559510433,-0.19972796254479183,Higher values associated with lower predicted attrition risk
+BusinessTravel_Travel_Frequently,0.00045508953251058065,-0.00010393479259711973,0.060338323136105015,Higher values associated with higher predicted attrition risk
+PromotionStagnationRatio,0.0004523416880317093,-6.126951895797947e-05,-0.13985182098324803,Higher values associated with lower predicted attrition risk
+PerformanceRating,0.0004450113747335147,-0.00023522919381998786,-0.09790278016305153,Higher values associated with lower predicted attrition risk
+AgeMinusWorkingYears,0.0004448545652955777,-0.0002863034352424671,-0.09217210643026087,Higher values associated with lower predicted attrition risk
+JobRole_Healthcare Representative,0.00029254834720452864,0.0001758324739546906,0.14815305437555737,Higher values associated with higher predicted attrition risk
+BusinessTravel_Travel_Rarely,0.0002823598662090852,-0.00012586789737727895,0.04655645040344709,Non-linear or context-dependent association
+EducationField_Marketing,0.00018857313940043522,0.00018857313940043522,0.2538683768407373,Higher values associated with higher predicted attrition risk
+EducationField_Human Resources,4.426925365014065e-05,4.426925365014065e-05,0.44415045263218794,Higher values associated with higher predicted attrition risk
+BusinessTravel_Non-Travel,3.0449441933111338e-05,-3.0449441933111338e-05,-0.1837130208327964,Higher values associated with lower predicted attrition risk
+JobRole_Manufacturing Director,1.5536745016531142e-05,-1.5536745016531142e-05,-0.1671636503753909,Higher values associated with lower predicted attrition risk
+Department_Human Resources,0.0,0.0,0.0,Non-linear or context-dependent association
